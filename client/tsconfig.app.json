@@ -23,6 +23,7 @@
     "noFallthroughCasesInSwitch": true,
 
     /* Path aliases (required by shadcn/ui) */
+    "ignoreDeprecations": "6.0",
     "baseUrl": ".",
     "paths": {
       "@/*": ["./src/*"]
